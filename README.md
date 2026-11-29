@@ -8,17 +8,16 @@ Managed with [GNU Stow](https://www.gnu.org/software/stow/).
 
 ```bash
 # Symlink everything into $HOME
-stow bongocat fastfetch ghostty helix herdr niri noctalia yazi zsh
+stow fastfetch ghostty helix herdr niri noctalia yazi zsh
 
 # Remove symlinks
-stow -D bongocat fastfetch ghostty helix herdr niri noctalia yazi zsh
+stow -D fastfetch ghostty helix herdr niri noctalia yazi zsh
 ```
 
 ## Packages
 
 | Package     | What it configures                                                  |
 | ----------- | ------------------------------------------------------------------- |
-| `bongocat`  | Bongo Cat typing overlay                                            |
 | `fastfetch` | System info with custom cat ASCII art                               |
 | `ghostty`   | Ghostty terminal + Noctalia theme                                   |
 | `helix`     | Helix editor (theme, LSPs for HTML/JS/Python)                       |
