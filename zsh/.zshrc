@@ -82,6 +82,7 @@ alias .....='cd ../../../..'
 alias sudo="sudo "
 alias pls="sudo "
 alias hx="helix "
+alias zed="zeditor "
 alias ls="lsd"
 alias install='sudo pacman -S'
 alias uninstall='sudo pacman -Rsn'
@@ -126,3 +127,12 @@ function y() {
 }
 
 eval "$(zoxide init zsh)"
+source /usr/share/nvm/init-nvm.sh
+
+
+# Load Angular CLI autocompletion.
+source <(ng completion script)
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/elve/.local/bin:$PATH"

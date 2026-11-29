@@ -1,5 +1,5 @@
     layout {
-        gaps 8 // Gap between windows
+        gaps 10 // Gap between windows
         center-focused-column "never" // Don’t auto-center focused column
 
         background-color "transparent" // <- needed for noctalia-shell to set wallpaper
@@ -12,16 +12,16 @@
 
         struts 
     focus-ring {
-        width 1
+        width 2
 
-        active-color "#33d17a"
+        active-color "#99c1f1"
 
         inactive-color "#77767b"
     }
     border {
         off
 
-        active-color "#2ec27e"
+        active-color "#99c1f1"
 
         inactive-color "#77767b"
     }

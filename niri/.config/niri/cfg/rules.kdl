@@ -30,7 +30,7 @@ window-rule { match app-id=r"Apache NetBeans IDE 26"; open-maximized true; }
 window-rule { match app-id=r"ONLYOFFICE"; open-maximized true; }
 
 window-rule {
-    geometry-corner-radius 4
+    geometry-corner-radius 10
     clip-to-geometry true
     draw-border-with-background false
     background-effect {
@@ -59,4 +59,4 @@ layer-rule {
 
 window-rule { match app-id=r"zoom" title=r"annotate_toolbar" is-floating=true; }
 
-window-rule { match app-id=r"dev.zed.Zed"; opacity 0.95; background-effect { blur true; }; }
+window-rule { match title=r"Noctalia Settings" is-floating=true; }

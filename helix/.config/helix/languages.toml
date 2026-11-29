@@ -11,3 +11,25 @@ args = ["--stdio"]
 [language-server.ruff]
 command = "ruff"
 args = ["server"]
+
+[[language]]
+name = "go"
+auto-format = true
+# We rely on gopls's internal formatting to handle both formatting and imports.
+# If you explicitly declare a formatter here, it overrides/blocks some gopls features.
+
+[language-server.gopls]
+command = "gopls"
+
+[language-server.gopls.config]
+# Enable localized staticcheck analyzers for deeper linting
+"ui.diagnostic.staticcheck" = true
+
+# Complete unimported packages and automatically add/remove imports on save
+"ui.completion.usePlaceholders" = true
+"formatting.gofumpt" = true # Toggle to false if you prefer standard gofmt
+
+[language-server.gopls.config.analyses]
+unusedparams = true
+shadow = true
+unusedwrite = true

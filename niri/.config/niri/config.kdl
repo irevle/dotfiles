@@ -18,6 +18,8 @@ include "./cfg/misc.kdl"
 gestures {
     hot-corners {
         off
+
+        top-left
     }
 }
 
