@@ -18,11 +18,11 @@ stow -D fastfetch ghostty helix herdr niri noctalia yazi zsh
 
 | Package     | What it configures                                                  |
 | ----------- | ------------------------------------------------------------------- |
-| `fastfetch` | System info with custom cat ASCII art                               |
+| `fastfetch` | System info with custom ASCII art                                   |
 | `ghostty`   | Ghostty terminal + Noctalia theme                                   |
-| `helix`     | Helix editor (theme, LSPs for HTML/JS/Python)                       |
-| `herdr`     | Herdr agent environment (config, session state)                     |
+| `helix`     | Helix editor (theme, LSPs)                                          |
+| `herdr`     | Herdr agent environment)                                            |
 | `niri`      | Niri compositor (keybinds, animations, layout, input, rules)        |
 | `noctalia`  | Noctalia shell (bar, dock, control center, colorschemes, plugins)   |
-| `yazi`      | Yazi file manager (tokyo-night, full-border)                        |
+| `yazi`      | Yazi file manager (full-border)                                     |
 | `zsh`       | Zsh via Zinit, Starship prompt, completions, aliases                |
